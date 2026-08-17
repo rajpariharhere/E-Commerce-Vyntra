@@ -422,9 +422,9 @@ Refer to:
 
 ## 👤 Author
 
-**Vamshi Prasad Goteti**  
+**Ashok Raj Singh**  
 Full-Stack Java Developer  
-Spring Boot • React • JPA • SQL
+Java • Spring Boot • React • JPA/Hibernate • MySQL • REST APIs
 
 ---
 
